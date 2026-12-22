@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello World</title>
+  <title>你好</title>
   <style>
     :root {
       color-scheme: light;
@@ -22,7 +22,7 @@
       place-items: center;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
         "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: radial-gradient(circle at 50% 30%, #1e3a5f 0%, var(--bg) 70%);
+      background: url('background.jpg') center center / cover no-repeat fixed;
       color: var(--text);
     }
 
@@ -30,8 +30,10 @@
       text-align: center;
       padding: 3rem 4rem;
       border-radius: 1.25rem;
-      background: var(--card);
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
     }
 
     h1 {
@@ -70,8 +72,8 @@
 </head>
 <body>
   <main>
-    <h1>Hello, <span>World!</span></h1>
-    <p>我的第一个网站 · 由 GitHub Pages 托管</p>
+    <h1><span>你好</span></h1>
+    <p>powerd by zxy</p>
     <div class="clock">
       <div class="clock-time" id="clock-time">--:--:--</div>
       <div class="clock-date" id="clock-date">加载中...</div>
